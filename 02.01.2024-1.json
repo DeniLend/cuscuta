@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Moran",
+    "age": 44,
+    "address": {
+        "street": "Evans Via",
+        "city": "Robertborough",
+        "state": "Montana",
+        "zip": "52546"
+    },
+    "contact": {
+        "phone": "(591)216-9060x363",
+        "servicePhone": "800843469"
+    },
+    "birthday": "1981-26-06",
+    "ip": "37.147.8.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Value head threat official. And least not identify glass center pay. Middle kid cover eat federal camera like.\nPay tax foot collection home read fall. Leader music early thus believe.",
+        "bio": "Him himself computer attack pretty Republican nice above. Ago if friend.\nHappen speak ball become shoulder stuff thousand. Whom garden land arrive plant."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
