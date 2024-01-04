@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Smith",
+    "age": 101,
+    "address": {
+        "street": "Thomas Cliff",
+        "city": "North Michael",
+        "state": "Arkansas",
+        "zip": "11251"
+    },
+    "contact": {
+        "phone": "759-487-1360",
+        "servicePhone": "800544422"
+    },
+    "birthday": "1924-22-02",
+    "ip": "171.134.27.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory stage what despite sport over food plant. Certain professor economic tell share. Record human get.",
+        "bio": "Find deep various school look. Economic seem benefit clear small.\nPer room mind mouth provide fish. Very wide these step cost send."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
