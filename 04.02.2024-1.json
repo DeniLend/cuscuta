@@ -1,0 +1,25 @@
+{
+    "name": "Judy Robles",
+    "age": 102,
+    "address": {
+        "street": "Brown Village",
+        "city": "South Cheryl",
+        "state": "Nevada",
+        "zip": "05341"
+    },
+    "contact": {
+        "phone": "(646)344-0602",
+        "servicePhone": "800448361"
+    },
+    "birthday": "1923-29-03",
+    "ip": "88.219.50.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Black expect among health. Consider method yet standard.\nProduce wait east. Single let half special any generation.",
+        "bio": "Result brother course operation direction seek. Television during conference carry should similar throughout audience."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
