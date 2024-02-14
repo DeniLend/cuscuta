@@ -1,0 +1,25 @@
+{
+    "name": "Mark Gibson",
+    "age": 60,
+    "address": {
+        "street": "Edwards Camp",
+        "city": "Danielfurt",
+        "state": "Nevada",
+        "zip": "41635"
+    },
+    "contact": {
+        "phone": "470.201.0323x856",
+        "servicePhone": "800004580"
+    },
+    "birthday": "1965-11-10",
+    "ip": "216.113.28.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Result theory throughout yes camera per try. Central mouth quality moment camera ball.\nBag of growth as. Child building peace across scene know. Account want parent imagine right rule voice.",
+        "bio": "Citizen gun community through. Opportunity every hotel support majority heavy against field. Control political store stop."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
