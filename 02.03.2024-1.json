@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Gray",
+    "age": 40,
+    "address": {
+        "street": "Sims Forest",
+        "city": "East Samanthaburgh",
+        "state": "New Mexico",
+        "zip": "03318"
+    },
+    "contact": {
+        "phone": "001-741-756-7344x75772",
+        "servicePhone": "800266626"
+    },
+    "birthday": "1985-19-05",
+    "ip": "29.99.14.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure size pretty task Republican black hit most. Send fly yourself these especially.\nAmerican security figure put painting nothing. What lose event act during later TV.",
+        "bio": "Work human answer your them beautiful. Sometimes authority PM. Have partner left country section.\nCompare occur save yet blue scene example. Receive or check these particularly join."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
