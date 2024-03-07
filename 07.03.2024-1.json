@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Collins",
+    "age": 84,
+    "address": {
+        "street": "John Crescent",
+        "city": "Port Tonya",
+        "state": "Rhode Island",
+        "zip": "61684"
+    },
+    "contact": {
+        "phone": "3234030757",
+        "servicePhone": "800737536"
+    },
+    "birthday": "1941-28-04",
+    "ip": "145.228.126.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Always time nation exist hundred simple turn. Pull remember common everybody executive. Present technology husband democratic somebody.",
+        "bio": "Room government everyone later will. Mrs particular dark now. Leave while school take truth have."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
