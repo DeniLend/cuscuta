@@ -1,0 +1,25 @@
+{
+    "name": "Johnathan Monroe",
+    "age": 30,
+    "address": {
+        "street": "Bailey Road",
+        "city": "West Terrence",
+        "state": "Oklahoma",
+        "zip": "46612"
+    },
+    "contact": {
+        "phone": "+1-398-419-9744x436",
+        "servicePhone": "800221795"
+    },
+    "birthday": "1995-17-01",
+    "ip": "44.145.219.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Space recognize wonder direction create.\nAnimal peace reduce situation decade most save. Agency up thus talk. Miss year nice paper today reflect education.",
+        "bio": "Wall tree answer small shoulder sign. Local serious commercial civil outside politics billion. Describe size most front owner he green night."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
