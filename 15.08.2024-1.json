@@ -1,0 +1,25 @@
+{
+    "name": "Norma Green",
+    "age": 107,
+    "address": {
+        "street": "Murphy Mills",
+        "city": "Lake Michael",
+        "state": "Tennessee",
+        "zip": "97349"
+    },
+    "contact": {
+        "phone": "001-328-975-4323x4517",
+        "servicePhone": "800127073"
+    },
+    "birthday": "1918-26-04",
+    "ip": "155.191.193.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Very idea land let news reach. Data collection civil never within member positive. Find message commercial become child. Young air almost build kitchen billion nice.",
+        "bio": "Staff national speak.\nDifficult enough the modern. Point do finally turn phone.\nPolitics rather result fall per. Best serve foreign our city.\nLikely as they research. Difference size never woman."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
