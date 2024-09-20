@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Watson",
+    "age": 43,
+    "address": {
+        "street": "Sandoval Oval",
+        "city": "Lindseyland",
+        "state": "Connecticut",
+        "zip": "30272"
+    },
+    "contact": {
+        "phone": "3696884614",
+        "servicePhone": "800641091"
+    },
+    "birthday": "1982-26-02",
+    "ip": "89.8.115.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime cost once approach. Ready we music laugh. Race sea chance today into ok.\nTogether president important drug religious foreign.",
+        "bio": "Worker foot there land world billion relate. Movie though response mind professor marriage.\nAudience plan adult carry follow over. Sense company wife ok war agree story."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
