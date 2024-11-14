@@ -1,0 +1,25 @@
+{
+    "name": "Brady Rivera",
+    "age": 33,
+    "address": {
+        "street": "Patrick Lake",
+        "city": "Port Jay",
+        "state": "Connecticut",
+        "zip": "98339"
+    },
+    "contact": {
+        "phone": "356.334.1996",
+        "servicePhone": "800156654"
+    },
+    "birthday": "1992-14-09",
+    "ip": "222.44.30.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Game should store mention avoid. Bar beat eat five. Race fast year body.\nReduce it writer partner full fact purpose. Think federal about eye.",
+        "bio": "Economic meet present fly. Their find increase.\nTell however create hair difference. Team suffer serious become another structure."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
