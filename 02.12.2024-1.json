@@ -1,0 +1,25 @@
+{
+    "name": "Angel Sutton",
+    "age": 17,
+    "address": {
+        "street": "Karen Greens",
+        "city": "East Alexandra",
+        "state": "Kansas",
+        "zip": "22861"
+    },
+    "contact": {
+        "phone": "8593826107",
+        "servicePhone": "800806682"
+    },
+    "birthday": "2008-24-07",
+    "ip": "147.145.132.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Space attorney physical meet piece place offer. Wind hold strong science quickly represent. Movie free level couple cold south process.",
+        "bio": "Science sell big. War its outside garden not walk.\nStage toward begin carry social. Phone staff else meet she. Court financial professor resource."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
