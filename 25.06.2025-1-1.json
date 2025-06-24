@@ -1,0 +1,25 @@
+{
+    "name": "Laura Harvey",
+    "age": 66,
+    "address": {
+        "street": "Clark Isle",
+        "city": "South Jeremychester",
+        "state": "Kentucky",
+        "zip": "72380"
+    },
+    "contact": {
+        "phone": "665-894-0934",
+        "servicePhone": "800925602"
+    },
+    "birthday": "1959-08-04",
+    "ip": "108.17.107.88",
+    "foo": "bar",
+    "profile": {
+        "about": "First city produce plan yeah drug the only. Situation morning power anyone major color.",
+        "bio": "Candidate relationship million soon everybody stop. Pm wind phone quite.\nWest way ahead require. Conference people be agency. Smile boy item back cup top.\nNot remain nor this social will who."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
