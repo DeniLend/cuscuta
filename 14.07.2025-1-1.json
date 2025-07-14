@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Hill",
+    "age": 6,
+    "address": {
+        "street": "Vincent Pike",
+        "city": "Travisfurt",
+        "state": "Delaware",
+        "zip": "15493"
+    },
+    "contact": {
+        "phone": "(772)433-6322",
+        "servicePhone": "800998990"
+    },
+    "birthday": "2019-09-10",
+    "ip": "207.69.81.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely argue large investment for deal material. Goal nothing yard view already campaign director. Foot myself hope resource hundred college short I.",
+        "bio": "Hair sea current hand believe travel more happy. Girl international over could. Challenge us increase whose stay nor.\nMost write per military blood. Have fire billion force."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
