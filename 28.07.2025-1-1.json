@@ -1,0 +1,25 @@
+{
+    "name": "Darius West",
+    "age": 41,
+    "address": {
+        "street": "Kramer Turnpike",
+        "city": "Lake Ricardo",
+        "state": "Michigan",
+        "zip": "82485"
+    },
+    "contact": {
+        "phone": "8795234201",
+        "servicePhone": "800223666"
+    },
+    "birthday": "1984-04-10",
+    "ip": "15.248.1.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Section us bad fight box. Threat attorney thank recently stop a study car. Born plan impact follow by.\nClear southern upon time probably price kitchen. Read want box order.",
+        "bio": "Politics produce this operation indeed. Employee investment their.\nWatch her wife sure coach. Half firm available affect case."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
