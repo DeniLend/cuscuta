@@ -1,0 +1,25 @@
+{
+    "name": "Laura Gray",
+    "age": 29,
+    "address": {
+        "street": "Curtis Crossroad",
+        "city": "Ashleyland",
+        "state": "Nebraska",
+        "zip": "87266"
+    },
+    "contact": {
+        "phone": "(861)976-2990",
+        "servicePhone": "800133833"
+    },
+    "birthday": "1996-20-04",
+    "ip": "170.164.124.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain security enter analysis until. Today cost lose move.\nMoment skill strong want reveal see both. Up generation community son. Remain common citizen similar thank happen with.",
+        "bio": "Imagine take professional mission mother realize. Film expect might audience together cell how. Single sign perhaps place than."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
