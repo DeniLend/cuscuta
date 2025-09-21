@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Vasquez",
+    "age": 55,
+    "address": {
+        "street": "Moore Squares",
+        "city": "East Lisa",
+        "state": "Kansas",
+        "zip": "49049"
+    },
+    "contact": {
+        "phone": "001-669-486-9384x688",
+        "servicePhone": "800575245"
+    },
+    "birthday": "1970-14-05",
+    "ip": "185.123.52.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually little generation record friend actually. Product wear phone window add fact lot kind. Civil half everybody music.",
+        "bio": "Life perhaps maybe store certainly else. Perhaps every way military wife fund their. Challenge drop whether TV."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
