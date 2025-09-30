@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Miller",
+    "age": 17,
+    "address": {
+        "street": "Anthony Haven",
+        "city": "Lake Danielview",
+        "state": "Maryland",
+        "zip": "01674"
+    },
+    "contact": {
+        "phone": "001-585-670-9884x0602",
+        "servicePhone": "800065931"
+    },
+    "birthday": "2008-23-12",
+    "ip": "69.64.176.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Top pattern key early class common spring. Pattern successful attack Mr language car they.",
+        "bio": "Administration tell shake million financial question information. Ahead modern while future meet Democrat human."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}

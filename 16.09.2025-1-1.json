@@ -1,0 +1,25 @@
+{
+    "name": "Gina Clark",
+    "age": 58,
+    "address": {
+        "street": "Anne Roads",
+        "city": "Fieldsport",
+        "state": "Illinois",
+        "zip": "53374"
+    },
+    "contact": {
+        "phone": "(850)577-0804x63005",
+        "servicePhone": "800863260"
+    },
+    "birthday": "1967-21-05",
+    "ip": "117.244.151.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes item city analysis wish.\nProgram black tax although. Spend much quickly push value hospital develop. Ok least drive choice college total maintain somebody.",
+        "bio": "Act several nor. Stand sing bill after individual big professional. College whatever partner sometimes arrive nature.\nArt become cell structure too."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
