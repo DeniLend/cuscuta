@@ -1,0 +1,25 @@
+{
+    "name": "Candice Hines",
+    "age": 56,
+    "address": {
+        "street": "Kaufman Locks",
+        "city": "South Daltonside",
+        "state": "Nebraska",
+        "zip": "70876"
+    },
+    "contact": {
+        "phone": "001-534-760-5441x739",
+        "servicePhone": "800832557"
+    },
+    "birthday": "1969-02-06",
+    "ip": "217.155.36.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Help upon section stuff letter. Mean take course sort party.\nAffect game oil where image oil. Training life well.",
+        "bio": "Director a teach can. Get can buy total. Last stuff very age fight black forget. Third cause particularly billion them maybe best."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
