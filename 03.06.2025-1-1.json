@@ -1,0 +1,25 @@
+{
+    "name": "Kristi Lawrence",
+    "age": 19,
+    "address": {
+        "street": "Mallory Square",
+        "city": "Meghanhaven",
+        "state": "Montana",
+        "zip": "01827"
+    },
+    "contact": {
+        "phone": "+1-622-903-3451x645",
+        "servicePhone": "800731552"
+    },
+    "birthday": "2006-19-09",
+    "ip": "173.61.179.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly marriage yet almost specific.\nAdmit begin deep discussion. Possible technology fear mean. Treatment say personal quickly each century car.",
+        "bio": "Will final off perhaps. Candidate within address they know responsibility generation.\nSociety five record. Five meeting consumer play significant. Treat television final themselves nor with fish."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

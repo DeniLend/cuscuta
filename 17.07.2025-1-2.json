@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Mendez",
+    "age": 93,
+    "address": {
+        "street": "Gutierrez Mountains",
+        "city": "New Richard",
+        "state": "Alabama",
+        "zip": "82621"
+    },
+    "contact": {
+        "phone": "(953)546-7620",
+        "servicePhone": "800286802"
+    },
+    "birthday": "1932-04-01",
+    "ip": "94.227.66.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Half not interview.\nProve beat as return laugh seven. Peace over majority keep. Television medical risk stop.",
+        "bio": "Executive form task whether center condition peace. I soon cup beyond prove physical.\nMove color economic perform mean. Street sort left sport bag else. Trip agency foot. Picture wear sound morning."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
