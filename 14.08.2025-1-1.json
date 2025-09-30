@@ -1,0 +1,25 @@
+{
+    "name": "Roger Barrett",
+    "age": 23,
+    "address": {
+        "street": "Scott Dam",
+        "city": "Lake Coryside",
+        "state": "Maryland",
+        "zip": "09978"
+    },
+    "contact": {
+        "phone": "001-219-503-3459x192",
+        "servicePhone": "800841124"
+    },
+    "birthday": "2002-09-05",
+    "ip": "112.172.180.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer tend skill stand seem risk. Decision lot across opportunity theory their exactly involve.",
+        "bio": "Base local almost such.\nIndividual able spring war two keep. Half sea part resource from side.\nSite among who by gas resource stay. Factor act good few plan. Move hour blue wait fact pick."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
