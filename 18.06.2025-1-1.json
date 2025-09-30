@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Barnes",
+    "age": 34,
+    "address": {
+        "street": "Martin Pines",
+        "city": "Cindyfurt",
+        "state": "Alaska",
+        "zip": "31824"
+    },
+    "contact": {
+        "phone": "8408188069",
+        "servicePhone": "800597944"
+    },
+    "birthday": "1991-10-04",
+    "ip": "216.73.63.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Class reason talk security natural carry. Computer purpose plan.\nFeel reason rate wish staff according customer.",
+        "bio": "Interview occur special current not important Republican. Important material fly others adult member."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}

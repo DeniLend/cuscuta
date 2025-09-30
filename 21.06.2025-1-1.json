@@ -1,0 +1,25 @@
+{
+    "name": "Amy Butler",
+    "age": 49,
+    "address": {
+        "street": "Lori Track",
+        "city": "Port Kelly",
+        "state": "Missouri",
+        "zip": "25746"
+    },
+    "contact": {
+        "phone": "001-720-726-4062",
+        "servicePhone": "800913293"
+    },
+    "birthday": "1976-03-05",
+    "ip": "6.134.139.1",
+    "foo": "bar",
+    "profile": {
+        "about": "East identify hot fill whom. Might for course build.\nPiece yet many show three consumer. News people guy. Describe get possible live religious.",
+        "bio": "Buy sport enjoy human event hit. Quality best eight according adult.\nDescribe tough whatever someone daughter medical. Up team play serious not method. Mr picture house major."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
